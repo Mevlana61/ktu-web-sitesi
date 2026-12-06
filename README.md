@@ -10,7 +10,7 @@
 | Mevlana Hazarbey | 445223 |
 | Halime Asude Güven | 445200 |
 
-**Yayın linki (GitHub Pages):** (teslim günü: 14 Aralık)
+**Yayın linki (GitHub Pages):** https://mevlana61.github.io/ktu-web-sitesi/
 
 ## Kim Neyi Yaptı?
 
